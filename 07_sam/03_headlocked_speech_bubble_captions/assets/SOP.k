@@ -1,0 +1,1 @@
+ ftypisomisomiso2avc1mp41Lmoovlmvhd�@S@! trak\tkhd@S@�$edtselst@S �mdia mdhd<�U�-hdlrvideVideoHandler 0minfvmhd$dinfdrefurl �stbl�stsd�avc1�HHLavc62.28.102 libx264��6avcCd��gd��@�~�<1�h���Ȱ���btrtF�stts� stsshb�Hctts�
